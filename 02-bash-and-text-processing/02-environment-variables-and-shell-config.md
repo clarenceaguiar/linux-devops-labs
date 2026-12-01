@@ -26,7 +26,7 @@ Reference guide covering local vs. exported environment variables, standard Linu
 | :--- | :--- |
 | **`HOME`** | Path to the current user's personal home directory (e.g., `/home/clarence`) |
 | **`USER`** | Username of the currently logged-in account |
-| **`SHELL&** | Path to the user's configured default login shell (e.g., `/bin/bash`) |
+| **`SHELL** | Path to the user's configured default login shell (e.g., `/bin/bash`) |
 | **`PWD`** | Tracks the current working directory (*Print Working Directory*) |
 | **`PATH`** | Colon-separated (`:`) list of directories searched in order when executing commands |
 | **`TERM`** | Defines terminal capabilities and color/key support for interactive CLI programs (e.g., `xterm-256color`) |
