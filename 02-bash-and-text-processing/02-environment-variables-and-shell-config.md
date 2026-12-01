@@ -48,3 +48,13 @@ Adding a custom binary or script directory (such as `~/bin` or `~/.local/bin`) t
 A **Here Document (`<< 'EOF'`)** writes multi-line blocks cleanly into a file. Quoting `'EOF'` prevents premature variable expansion while writing the file (preserving `$VAR` literals inside scripts):
 
 * Payload pattern: `cat > script.sh << 'EOF'` followed by the shebang (`#!/usr/bin/env bash`), the script body, and `EOF` on its own line.
+```
+cat > script.sh << 'EOF'
+#!/usr/bin/env bash
+echo "Running as user: $USER"
+echo "Current directory: $PWD"
+EOF
+
+chmod +x script.sh
+
+``
